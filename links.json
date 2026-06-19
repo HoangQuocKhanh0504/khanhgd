@@ -1,0 +1,28 @@
+{
+  "versions": [
+    {
+      "id": "pc-2.208",
+      "name": "PC 2.208",
+      "device": "PC",
+      "downloadUrl": "https://gofile.io/d/1IJie8"
+    },
+    {
+      "id": "android-mod",
+      "name": "Android",
+      "device": "Android",
+      "downloadUrl": "https://gofile.io/d/3dUZGn"
+    },
+    {
+      "id": "geode-android",
+      "name": "Geode android",
+      "device": "Geode",
+      "downloadUrl": "https://gofile.io/d/eJWMOb"
+    },
+    {
+      "id": "geode-pc",
+      "name": "Geode PC",
+      "device": "Geode",
+      "downloadUrl": "https://gofile.io/d/kC6LQC"
+    }
+  ]
+}
